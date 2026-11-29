@@ -180,7 +180,7 @@ public class ActTransitionBanner : MonoBehaviour
 
         Canvas.ForceUpdateCanvases();
         activeSequence?.Kill();
-        actNumberText.text = "CHAPTER " + pendingActNumber;
+        actNumberText.text = "ACT " + pendingActNumber;
         titleText.text = pendingTitle;
         bannerRect.anchoredPosition = new Vector2(-GetOffscreenDistance(), 0f);
         bannerCanvasGroup.alpha = 0f;
